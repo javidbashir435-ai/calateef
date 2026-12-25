@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://calateefgabroo.com/sitemap.xml
+Sitemap: https://www.calateefgabroo.com/sitemap.xml
